@@ -6,3 +6,4 @@ data class Airport(
     val name: String,
     val passengers: Int
 )
+
