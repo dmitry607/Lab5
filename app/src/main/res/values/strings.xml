@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Flight Search</string>
+    <string name="search_hint">Введите код IATA или название аэропорта</string>
+    <string name="favorites_title">Избранные маршруты</string>
+    <string name="destinations_title">Направления из %s</string>
+    <string name="empty_favorites">Нет избранных маршрутов</string>
+    <string name="empty_destinations">Нет доступных направлений</string>
+    <string name="error_loading">Ошибка загрузки данных</string>
+    <string name="retry">Повторить</string>
+    <string name="clear">Очистить</string>
+    <string name="add_to_favorites">Добавить в избранное</string>
+    <string name="remove_from_favorites">Удалить из избранного</string>
+</resources>

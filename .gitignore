@@ -1,0 +1,29 @@
+# Android Studio
+.idea/
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+*.iws
+*.ipr
+.DS_Store
+
+# Gradle
+gradle-wrapper.jar
+/gradle/wrapper/gradle-wrapper.jar
+
+# Java
+*.class
+
+# Logs
+*.log
+
+# Keystore
+*.jks
+*.keystore
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
